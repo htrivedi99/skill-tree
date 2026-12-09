@@ -27,3 +27,7 @@ skill-tree/
 ```
 
 More branches (animation, lighting, audio, and so on) get added as skills are written.
+
+## License
+
+[MIT](LICENSE): free to use in your own games and projects, commercial ones included.
