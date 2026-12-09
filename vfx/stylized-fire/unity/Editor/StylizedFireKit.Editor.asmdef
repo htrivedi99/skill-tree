@@ -1,0 +1,7 @@
+{
+  "name": "StylizedFireKit.Editor",
+  "rootNamespace": "StylizedFireKit.EditorTools",
+  "references": ["StylizedFireKit"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false
+}
