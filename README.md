@@ -2,6 +2,12 @@
 
 Skills for game development with Claude: each one is a self-contained recipe (a `SKILL.md` plus any code it needs) that teaches an AI agent how to build one specific thing well.
 
+<p align="center">
+  <img src="vfx/stylized-fire/media/campfire_colours.gif" alt="Stylized campfire built with the stylized-fire skill, shifting from orange to green, blue, red and purple" width="560">
+  <br>
+  <em>Made with <a href="vfx/stylized-fire/">stylized-fire</a>. <a href="vfx/stylized-fire/media/campfire.mp4">Watch the full clip with sound (mp4)</a>.</em>
+</p>
+
 ## Skills
 
 | Branch | Skill | What it does |
